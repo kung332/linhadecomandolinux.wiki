@@ -6,3 +6,25 @@
 
 - NAVEGAR ENTRE PASTAS (**ENTRAR, SAIR, VOLTAR**)
 
+> `**pwd**`
+> > Mostra em qual diretório você está
+> > > EXEMPLO: <br/>
+> > > ![download](https://github.com/kung332/linhadecomandolinux/assets/125404332/18327820-cac4-425e-ad9f-eee535a549bc)
+
+> `**Is**`
+> > Mostra pastas e arquivos presentes no repositório
+> > > EXEMPLO: <br/>
+> > > ![new-date](https://github.com/kung332/linhadecomandolinux/assets/125404332/d4e20440-900d-4a6a-aab6-a40cfbd4403d)
+
+
+> `**cd**`
+> > Seguimento de um caminho para algum diretório
+> > > EXEMPLO: <br/>
+> > >  `cd/home/usuário/Downloads). `
+> > > ![download](https://github.com/kung332/linhadecomandolinux/assets/125404332/cb27dd7c-fb43-4988-a9df-deea47576009)
+
+
+> `**Cat**`
+> > Mostra pastas e arquivos presentes no repositório
+> > > EXEMPLO: <br/>
+> > > 
