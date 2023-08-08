@@ -27,4 +27,5 @@
 > `**Cat**`
 > > Mostra pastas e arquivos presentes no repositório
 > > > EXEMPLO: <br/>
-> > > 
+> > > ![utilizando-o-comando-cat-2017-11-21-17-28-54](https://github.com/kung332/linhadecomandolinux/assets/125404332/52626098-b534-418b-91ed-da4214afdfd1)
+
