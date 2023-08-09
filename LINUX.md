@@ -34,21 +34,12 @@
 > > > EXEMPLO: <br/>
 > > > ![Create-Directory-in-Linux](https://github.com/kung332/linhadecomandolinux/assets/125404332/702e9460-b284-4211-b8dc-02e1e5fb3975)
 
-> `**mkdir**`
-> >  seguido do nome que você quer dar cria um novo diretório dentro do diretório em que você se encontra.
-> > > EXEMPLO: <br/>
-> > > ![Create-Directory-in-Linux](https://github.com/kung332/linhadecomandolinux/assets/125404332/702e9460-b284-4211-b8dc-02e1e5fb3975)
-
 
 > `**rm**`
 > >  seguindo do nome do arquivo, remove este
 > > > EXEMPLO: <br/>
 > > > ![ZScreenshot33](https://github.com/kung332/linhadecomandolinux/assets/125404332/852c8613-217f-4323-a88d-bb86ae896d66)
 
-> `**rm**`
-> >  seguindo do nome do arquivo, remove este
-> > > EXEMPLO: <br/>
-> > > ![ZScreenshot33](https://github.com/kung332/linhadecomandolinux/assets/125404332/852c8613-217f-4323-a88d-bb86ae896d66)
 
 > `**cp**`
 > >  utilize o comando cp seguido do nome do artefato de origem e posteriormente informe o caminho de destino para ele.
