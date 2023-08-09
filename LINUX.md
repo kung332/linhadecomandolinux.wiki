@@ -24,7 +24,7 @@
 > > > ![download](https://github.com/kung332/linhadecomandolinux/assets/125404332/cb27dd7c-fb43-4988-a9df-deea47576009)
 
 > `**cat >**`
-> > Cria o arquivo dentro do repositório;
+> > Cria o arquivo dentro do repositório; <br/>
 > `**cat**`
 > > Mostra pastas e arquivos presentes no repositório;
 > > > EXEMPLO: <br/>
