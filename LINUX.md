@@ -36,9 +36,15 @@
 
 
 > `**rm**`
-> >  seguindo do nome do arquivo, remove este
+> >  seguindo do nome da pasta, remove este
 > > > EXEMPLO: <br/>
 > > > ![ZScreenshot33](https://github.com/kung332/linhadecomandolinux/assets/125404332/852c8613-217f-4323-a88d-bb86ae896d66)
+
+> `**rmdir**`
+> >  seguindo do nome do arquivo, remove este arquivo
+> > > EXEMPLO: <br/>
+> > > ![download](https://github.com/kung332/linhadecomandolinux/assets/125404332/6f4d0734-0652-4e91-901c-75e964d180b7)
+
 
 
 > `**cp**`
